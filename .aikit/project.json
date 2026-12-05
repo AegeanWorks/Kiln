@@ -3,20 +3,24 @@
   "name": "kiln",
   "test_command": "cargo test",
   "topics": [
+    "aegean-license",
+    "aegeanworks",
     "aikit",
     "aikit-integrated",
-    "source-available",
-    "aegean-license",
-    "commercial-license",
-    "rust",
+    "archived",
     "cli",
-    "testing",
-    "test-data",
-    "fixtures",
+    "commercial-license",
     "deterministic",
-    "zero-dependency",
+    "developer-tools",
+    "fixtures",
+    "library",
     "local-first",
-    "developer-tools"
+    "offline",
+    "rust",
+    "source-available",
+    "test-data",
+    "testing",
+    "zero-dependency"
   ],
   "gates": {
     "fixtures": "cargo run --quiet --bin kiln -- check --manifest examples/kiln.toml"
